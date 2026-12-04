@@ -240,7 +240,7 @@ a { color: inherit; }
 .product-card__media { aspect-ratio: 16 / 11; position: relative; overflow: hidden; border-bottom: 1px solid var(--line); }
 .product-card__media--pstay { background: #cfe0e8; }
 .product-card__media--uigift { background: #f1edf7; }
-.product-card__media--recomi { background: #f4f4f6; }
+.product-card__media--bell { background: #ffffff; }
 .product-card__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; }
 .product-card__img--top { object-position: top center; }
 .product-card__body { padding: 26px; }
